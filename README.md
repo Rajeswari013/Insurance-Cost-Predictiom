@@ -66,5 +66,5 @@ Random Forest Regressor outperformed Linear Regression in terms of evaluation me
 Feature importance analysis showed that smoking status, age, and BMI are the most influential factors in predicting insurance cost.
 
 # ✍️ Author
-Gayatri – https://www.linkedin | https://github.com/Gayatri200805
+Rajeswari Aasu – www.linkedin.com/in/rajeswariaasu28 | https://github.com/Rajeswari013
 
